@@ -34,5 +34,14 @@ La création d'une nouvelle story se fait en plusieurs étapes qui sont détaill
 * **description** : (_facultatif_) Description de l'action
 * **master** : (_facultatif_) true/false indique si cette action figure sur le panneau du maître du jeu
 ## 3. Création des Interfaces
-
-## 4. Ajout des Composants
+```javascript
+{
+    "roleId": 1
+    "pages": [{...}, {...}, {...}],
+    "cols": 6,
+    "rows": 6,
+    "displayIa": true
+    "messages": [{...}, {...}, {...}]
+}
+```
+## 4. Ajout des pages de Composants
