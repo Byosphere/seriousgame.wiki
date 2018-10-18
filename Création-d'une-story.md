@@ -1,5 +1,6 @@
-
 La création d'une nouvelle story se fait en plusieurs étapes qui sont détaillées ici :
+Chaque story est dans un fichier .json à placer dans le dossier : data/stories/ 
+Le nom du fichier n'est pas important.
 ## 1. Paramètres d'une story
 ```javascript
 {
